@@ -4,7 +4,7 @@ An advanced script hub for Roblox: one window, a collection of universal tools t
 
 Run it
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Naxortop/based-hub/main/loader.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Naxortop/Arab-hub/main/loader.lua"))()
 
 The first run downloads the hub, the fonts, icons and sounds it uses, and its films (the intros and the one on the Home tab) into your executor’s workspace, and shows how far along it is: about 520 MB on a 1080p or larger screen, 220 MB on a smaller one, nearly all of it the films (the intro you start on comes first). After that there is no download and no download screen; it starts straight away and only fetches what has changed, a new film included. With no network it starts the build you already have.
 
